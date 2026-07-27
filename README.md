@@ -43,6 +43,9 @@ This project provides a complete digital ticketing solution for museum guests. I
 | ![Checkout](./checkout.png) | ![Admin](./admin.png) |
 
 ---
+## 🗄️ Database Design (MySQL)
+
+![Database Schema](./db-schema.png)
 
 ## 🚀 How to Run Locally
 
