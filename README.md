@@ -36,7 +36,7 @@ This project provides a complete digital ticketing solution for museum guests. I
 
 | Landing Page | Homepage |
 | :---: | :---: |
-| ![Landing Page](./landing%20page.png) | ![Homepage](./homepage.png) |
+| ![Landing Page](./landingpage.png) | ![Homepage](./homepage.png) |
 
 | Checkout Flow | Admin Panel |
 | :---: | :---: |
